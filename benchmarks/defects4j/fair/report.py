@@ -85,7 +85,10 @@ def main(fair):
     # ── scored mutants (same as the native report) and fair kills ──
     scored = {}
     for key, _, _ in CLASSES:
-        scored[key] = [r["id"] for r in read_tsv(os.path.join(mut, f"{key}.status.tsv"))
+        # fair/<key>.status.tsv, when present, is the sample this fair run scored (Flat3Map and TreeList were
+        # compiled on a second machine and sampled differently); otherwise the native sample is used
+        own = os.path.join(fair, f"{key}.status.tsv")
+        scored[key] = [r["id"] for r in read_tsv(own if os.path.exists(own) else os.path.join(mut, f"{key}.status.tsv"))
                        if r["status"] == "VALID" and r["sampled"] == "yes"]
     rows = {key: read_tsv(os.path.join(fair, f"{key}.fair.rows.tsv")) for key, _, _ in CLASSES}
     killed = defaultdict(set)      # (key, suite) -> mutant ids

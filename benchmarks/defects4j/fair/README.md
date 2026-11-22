@@ -60,6 +60,7 @@ The run needs what `mutation.sh` needs: TestGen built, Defects4J set up (`setup.
      - On Flat3Map this is exactly the 13 mutants TestGen kills natively through a PRE assertion. With the copy they are fair `PRE_DIVERGENCE` kills, and testgen-long's fair kills equal its native 87.
      - The removed PRE assertions count in `assertions_removed` for the TestGen suites.
 6. **Same mutants.** The scored set is exactly the one in `mutation/<key>.status.tsv`: the seed-1 sample of up to 300 per class, with the same INVALID/TCE exclusions.
+   - **Exception: Flat3Map and TreeList.** The fair run compiled the mutants on a second machine, where a few compiled differently, so its seed-1 sample differs from the native one. That sample is kept as `fair/<key>.status.tsv`, and `report.py` scores it instead of `mutation/<key>.status.tsv`. Table 4 compares native and fair only on the mutants both samples hold: 289 of 300 for Flat3Map, 208 of 300 for TreeList.
    - The mutants are planted and compiled by `D4jMutationRun` itself, run with no suites so it only plants and compiles. `fair.sh` stops if its sample differs from the native one.
    - Only the Commons class is mutated, never the adapter or the monitor.
    - Each (mutant, suite) pair runs in its own JVM through `MutantTestMain`, with the same settings as `mutation.sh`: 30 s wall clock, `-Xmx512m`, headless, `TZ=America/Los_Angeles`.
