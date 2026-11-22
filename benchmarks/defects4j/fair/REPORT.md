@@ -151,9 +151,9 @@ Per class, only the mutants scored both in the committed native sample (`git HEA
 | --- | --- | --- | --- | --- | --- | --- |
 | SetUniqueList (3.x) (Collections-19f) | 86 | 51.2% / 47.7% | 64.0% / 60.5% | 43.0% / 17.4% | 66.9% / 33.7% / 40.7% | +2.9 / -26.7 / -19.8 |
 | SetUniqueList (4.x) (Collections-21f) | 79 | 48.1% / 44.3% | 51.9% / 48.1% | 48.1% / 19.0% | 66.5% / 32.9% / 38.0% | +14.6 / -15.2 / -10.1 |
-| Flat3Map (Collections-6f) | 300 | 29.0% / 29.0% | 29.0% / 29.0% | 7.5% / 7.7% | 49.3% / 7.7% / 7.7% | +20.3 / -21.3 / -21.3 |
+| Flat3Map (Collections-6f) | 289 | 28.4% / 28.4% | 28.4% / 28.4% | 7.8% / 7.6% | 51.2% / 7.6% / 7.6% | +22.8 / -20.8 / -20.8 |
 | MultiValueMap (Collections-4f) | 94 | 51.1% / 46.8% | 51.1% / 46.8% | 44.1% / 41.5% | 69.7% / 44.7% / 36.7% | +18.6 / -2.1 / -10.1 |
-| TreeList (Collections-20f) | 300 | 43.7% / 43.7% | 43.7% / 43.7% | 37.5% / 10.7% | 46.0% / 12.3% / 22.7% | +2.3 / -31.3 / -21.0 |
+| TreeList (Collections-20f) | 208 | 43.8% / 43.8% | 43.8% / 43.8% | 54.1% / 8.7% | 66.3% / 10.1% / 20.7% | +22.6 / -33.7 / -23.1 |
 | ListOrderedMap (4.x) (Collections-22f) | 69 | 59.4% / 58.0% | 59.4% / 58.0% | 10.9% / 21.7% | 37.0% / 22.5% / 23.2% | -22.5 / -35.5 / -34.8 |
 | StrBuilder (Lang-59f) | 296 | 36.8% / 36.5% | 38.2% / 37.8% | 50.7% / 14.2% | 56.4% / 24.0% / 27.9% | +18.2 / -13.9 / -10.0 |
 
@@ -194,8 +194,8 @@ Per tool: mutants some native suite of the tool kills but no same-oracle suite o
 
 | Tool | Killed natively | Killed under the same oracle | Lost | regression-only check | invalid call | no adapter call |
 | --- | --- | --- | --- | --- | --- | --- |
-| TestGen, long string only | 498 | 486 | 12 | 12 | 0 | 0 |
-| TestGen, + short strings | 516 | 504 | 12 | 12 | 0 | 0 |
+| TestGen, long string only | 453 | 486 | 12 | 12 | 0 | 0 |
+| TestGen, + short strings | 471 | 504 | 12 | 12 | 0 | 0 |
 | Randoop | 688 | 181 | 543 | 16 | 0 | 527 |
 | EvoSuite, default criteria | 854 | 376 | 522 | 23 | 102 | 397 |
 | EvoSuite, black-box criteria | 854 | 409 | 492 | 24 | 53 | 415 |
@@ -222,7 +222,7 @@ What each tool is given to generate its tests. *Code* = the implementation's cod
 
 ## 8. Cross-setting summary
 
-Median mutation score over the mutants scored in every sample (1224 shared mutants: scored in the committed native sample and in the current one, as in table 4; here added over the classes), and real bugs detected **of 11** (Collections-1 left out, see above). Seeded tools: median of the 10 seeds; bugs *median per run / in any of the 10 seeds*. TestGen is deterministic: one run.
+Median mutation score over the mutants scored in every sample (1121 shared mutants: scored in the committed native sample and in the current one, as in table 4; here added over the classes), and real bugs detected **of 11** (Collections-1 left out, see above). Seeded tools: median of the 10 seeds; bugs *median per run / in any of the 10 seeds*. TestGen is deterministic: one run.
 
 - **native**: each tool on its own API with its own oracle (`../mutation/`, `../COMPARISON.md`);
 - **same-oracle**: every tool on the adapter, judged by the contract monitor, 60 s (tables 1–6);
@@ -232,18 +232,18 @@ Median mutation score over the mutants scored in every sample (1224 shared mutan
 
 | Tool | native | same-oracle (60 s) | same-information | same-access | budget 180 s | real bugs (of 11): native | same-oracle | budget 180 s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TestGen, long string | 40.7% | 39.7% | 39.7% | 39.7% | – | 4 | 4 | – |
-| TestGen, + short strings | 42.2% | 41.2% | 41.2% | 41.2% | – | 8 | 8 | – |
-| Randoop | 34.3% | 14.8% | – | 14.8% | 14.8% | 1.6 / 4 | 1 / 1 | 1 / 1 |
-| EvoSuite, default criteria | 52.7% | 20.0% | – | – | 20.1% | 1.9 / 4 | 2 / 4 | 2 / 4 |
-| EvoSuite, black-box criteria | – | 21.5% | – | 21.5% | 22.1% | – | 2 / 4 | 2 / 3 |
-| RandPre, long string | – | – | 10.6% | – | – | – | 0 / 3 | – |
-| RandPre, all strings | – | – | 20.9% | – | – | – | 2.5 / 5 | – |
-| RandPre-pool, long string | – | – | 37.5% | – | – | – | 3 / 7 | – |
-| RandPre-pool, all strings | – | – | 41.3% | – | – | – | 4 / 8 | – |
-| RandPre, TestGen's time, long string | – | – | 24.3% | – | – | – | 2 / 5 | – |
-| RandPre, TestGen's time, all strings | – | – | 34.6% | – | – | – | 7 / 9 | – |
-| RandPre-pool, TestGen's time, long string | – | – | 39.6% | – | – | – | 3 / 7 | – |
+| TestGen, long string | 40.4% | 39.3% | 39.3% | 39.3% | – | 4 | 4 | – |
+| TestGen, + short strings | 42.0% | 40.9% | 40.9% | 40.9% | – | 8 | 8 | – |
+| Randoop | 37.5% | 14.8% | – | 14.8% | 14.8% | 1.6 / 4 | 1 / 1 | 1 / 1 |
+| EvoSuite, default criteria | 57.5% | 20.3% | – | – | 20.4% | 1.9 / 4 | 2 / 4 | 2 / 4 |
+| EvoSuite, black-box criteria | – | 21.5% | – | 21.5% | 21.8% | – | 2 / 4 | 2 / 3 |
+| RandPre, long string | – | – | 9.7% | – | – | – | 0 / 3 | – |
+| RandPre, all strings | – | – | 19.1% | – | – | – | 2.5 / 5 | – |
+| RandPre-pool, long string | – | – | 36.9% | – | – | – | 3 / 7 | – |
+| RandPre-pool, all strings | – | – | 41.2% | – | – | – | 4 / 8 | – |
+| RandPre, TestGen's time, long string | – | – | 24.7% | – | – | – | 2 / 5 | – |
+| RandPre, TestGen's time, all strings | – | – | 34.0% | – | – | – | 7 / 9 | – |
+| RandPre-pool, TestGen's time, long string | – | – | 39.3% | – | – | – | 3 / 7 | – |
 | RandPre-pool, TestGen's time, all strings | – | – | 42.9% | – | – | – | 7 / 10 | – |
 
 Native bugs for Randoop/EvoSuite: *mean detections per run / in any of the 10 seeds* (the native per-seed results are summarised in `../COMPARISON.md`; its per-run figures are means, not medians). Native EvoSuite was run once, with its default criteria; there is no native black-box run.
