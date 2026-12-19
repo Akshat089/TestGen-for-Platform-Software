@@ -1,0 +1,10 @@
+library	suite	tests	fail_on_correct	flaky	kept
+stack	randpre-family-s1	78	0	0	78
+stack	randpre-long-s1	1	0	0	1
+stack	randpre-pool-family-s1	78	0	0	78
+stack	randpre-pool-long-s1	1	0	0	1
+stack	randpre-pool-short-s1	1	0	0	1
+stack	randpre-short-s1	1	0	0	1
+stack	testgen-family	102	24	0	78
+stack	testgen-long	1	0	0	1
+stack	testgen-short	1	0	0	1

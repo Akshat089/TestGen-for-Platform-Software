@@ -1,0 +1,13 @@
+bug	generation_version	long_string	calls	long_status	long_detail	replay_versions	testgen_long	testgen_all	randoop	evosuite-default	evosuite-blackbox	randoop-b180	evosuite-default-b180	evosuite-blackbox-b180	randpre-long	randpre-all	randpre-pool-long	randpre-pool-all	randpre-timed-long	randpre-timed-all	randpre-pool-timed-long	randpre-pool-timed-all
+Collections-1	Collections-1f	Flat3MapDryRun	16	GENERATED		Collections-1f x2, Collections-1b	NO_TESTS	NOT_DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	3/10	7/10	0/10	0/10	3/10	7/10
+Collections-5	Collections-5f	SetUniqueListDryRun	16	INCORRECT_SEQUENCE	INCORRECT SEQUENCE: call 9 (indexOf): L.contains(e)	Collections-5f x2, Collections-5b	-	DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	2/10	0/10	1/10	0/10	10/10	0/10	10/10
+Collections-6	Collections-6f	Flat3MapDryRun	16	GENERATED		Collections-6f x2, Collections-6b	DETECTED	DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	4/10	8/10	0/10	4/10	4/10	8/10
+Collections-15	Collections-15f	SetUniqueListDryRun	16	INCORRECT_SEQUENCE	INCORRECT SEQUENCE: call 12 (removeElement): L.contains(e)	Collections-15f x2, Collections-15b	-	DETECTED	0/10	2/10	3/10	0/10	5/10	0/10	0/10	8/10	8/10	10/10	6/10	10/10	9/10	10/10
+Collections-16	Collections-16f	SetUniqueListDryRun	16	INCORRECT_SEQUENCE	INCORRECT SEQUENCE: call 12 (removeElement): L.contains(e)	Collections-16f x2, Collections-16b	-	DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	10/10	0/10	10/10
+Collections-19	Collections-19f	SetUniqueListDryRun	16	GENERATED		Collections-19f x2, Collections-19b	DETECTED	DETECTED	0/10	4/10	5/10	0/10	4/10	6/10	0/10	0/10	1/10	3/10	4/10	6/10	1/10	5/10
+Collections-21	Collections-21f	SetUniqueListDryRun	16	GENERATED		Collections-21f x2, Collections-21b	NOT_DETECTED	DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	10/10	0/10	10/10
+Lang-59	Lang-59f	StrBuilderDryRun	17	GENERATED		Lang-59f x2, Lang-59b	NOT_DETECTED	NOT_DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10
+Lang-61	Lang-61f	StrBuilderDryRun	17	GENERATED		Lang-61f x2, Lang-61b	NOT_DETECTED	NOT_DETECTED	0/10	3/10	5/10	0/10	4/10	3/10	1/10	3/10	3/10	3/10	2/10	4/10	3/10	3/10
+Collections-22	Collections-22f	ListOrderedMapDryRun	16	GENERATED		Collections-22f x2, Collections-22b	NOT_DETECTED	NOT_DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	0/10	0/10	1/10	1/10	0/10	0/10	1/10	3/10
+Collections-20	Collections-20f	TreeListDryRun	16	GENERATED		Collections-20f x2, Collections-20b	DETECTED	DETECTED	0/10	0/10	0/10	0/10	0/10	0/10	2/10	3/10	5/10	5/10	2/10	3/10	5/10	5/10
+Collections-4	Collections-4f	MultiValueMapDryRun	16	GENERATED		Collections-4f x2, Collections-4b	DETECTED	DETECTED	10/10	10/10	10/10	10/10	10/10	10/10	4/10	10/10	10/10	10/10	10/10	10/10	10/10	10/10

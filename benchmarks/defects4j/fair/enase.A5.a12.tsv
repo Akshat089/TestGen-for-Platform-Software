@@ -1,0 +1,41 @@
+library	variant	testgen_generated	variant_generated_per_seed	testgen_valid_calls	variant_valid_calls_per_seed
+stack	randpre	80	80,80,80,80,80,80,80,80,80,80	424	424,424,424,424,424,424,424,424,424,424
+stack	randpre-pool	80	80,80,80,80,80,80,80,80,80,80	424	424,424,424,424,424,424,424,424,424,424
+stack	randpre-timed	80		424	
+stack	randpre-pool-timed	80		424	
+queue	randpre	2	118,118,118,118,118,118,118,118,118,118	29	659,659,659,659,659,659,659,659,659,659
+queue	randpre-pool	2	118,118,118,118,118,118,118,118,118,118	29	659,659,659,659,659,659,659,659,659,659
+queue	randpre-timed	2		29	
+queue	randpre-pool-timed	2		29	
+mathlib	randpre	2	262,261,262,262,262,262,261,262,261,262	28	1313,1309,1313,1313,1313,1313,1307,1313,1306,1313
+mathlib	randpre-pool	2	262,262,261,262,262,261,262,259,261,257	28	1313,1313,1309,1313,1313,1309,1313,1297,1307,1290
+mathlib	randpre-timed	2		28	
+mathlib	randpre-pool-timed	2		28	
+arraylib	randpre	2	169,184,166,183,172,167,176,179,175,181	29	861,940,827,958,874,842,888,908,901,929
+arraylib	randpre-pool	2	221,229,239,234,226,224,226,222,223,227	29	1172,1208,1267,1248,1209,1203,1211,1203,1195,1195
+arraylib	randpre-timed	2		29	
+arraylib	randpre-pool-timed	2		29	
+linkedlist	randpre	2	135,135,135,135,135,135,135,135,135,135	28	687,687,687,687,687,687,687,687,687,687
+linkedlist	randpre-pool	2	135,135,135,135,135,135,135,135,135,135	28	687,687,687,687,687,687,687,687,687,687
+linkedlist	randpre-timed	2		28	
+linkedlist	randpre-pool-timed	2		28	
+heap	randpre	2	116,116,116,116,116,116,116,116,116,116	29	674,674,674,674,674,674,674,674,674,674
+heap	randpre-pool	2	116,116,116,116,116,116,116,116,116,116	29	674,674,674,674,674,674,674,674,674,674
+heap	randpre-timed	2		29	
+heap	randpre-pool-timed	2		29	
+set	randpre	2	85,84,86,83,85,87,84,94,87,91	28	422,421,429,411,431,437,422,464,462,486
+set	randpre-pool	2	128,128,130,129,129,129,130,128,124,128	28	664,667,679,677,667,671,681,664,640,665
+set	randpre-timed	2		28	
+set	randpre-pool-timed	2		28	
+hashmap	randpre	96	35,34,30,35,23,25,39,30,32,33	526	178,172,150,192,112,148,192,138,158,171
+hashmap	randpre-pool	96	87,91,87,89,86,86,86,89,87,86	526	476,497,474,485,469,466,471,488,478,468
+hashmap	randpre-timed	96		526	
+hashmap	randpre-pool-timed	96		526	
+ticketservice	randpre	120	21,21,20,21,22,22,19,21,21,21	627	78,80,73,77,82,80,68,80,75,80
+ticketservice	randpre-pool	120	66,66,71,69,70,68,70,69,68,69	627	304,299,330,315,322,316,327,316,313,317
+ticketservice	randpre-timed	120		627	
+ticketservice	randpre-pool-timed	120		627	
+orderservice	randpre	45	7,3,7,4,6,3,6,5,3,6	233	31,14,25,17,26,9,25,20,9,24
+orderservice	randpre-pool	45	50,50,48,49,47,51,50,53,50,49	233	263,262,252,255,245,268,259,275,257,254
+orderservice	randpre-timed	45		233	
+orderservice	randpre-pool-timed	45		233	

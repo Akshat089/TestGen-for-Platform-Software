@@ -1,0 +1,57 @@
+library	variant	testgen_yes_variant_no	blocking	testgen_no_variant_yes
+stack	randpre	0		0
+stack	randpre-pool	0		0
+stack	randpre-timed	0		0
+stack	randpre-pool-timed	0		0
+queue	randpre	0		0
+queue	randpre-pool	0		0
+queue	randpre-timed	0		0
+queue	randpre-pool-timed	0		0
+mathlib	randpre	0		0
+mathlib	randpre-pool	0		0
+mathlib	randpre-timed	0		0
+mathlib	randpre-pool-timed	0		0
+arraylib	randpre	11	REJECTED get=3;REJECTED set=8	0
+arraylib	randpre-pool	2	REJECTED set=2	0
+arraylib	randpre-timed	0		0
+arraylib	randpre-pool-timed	0		0
+linkedlist	randpre	0		0
+linkedlist	randpre-pool	0		0
+linkedlist	randpre-timed	0		0
+linkedlist	randpre-pool-timed	0		0
+heap	randpre	0		0
+heap	randpre-pool	0		0
+heap	randpre-timed	0		0
+heap	randpre-pool-timed	0		0
+set	randpre	12	REJECTED remove=12	0
+set	randpre-pool	0		0
+set	randpre-timed	0		0
+set	randpre-pool-timed	0		0
+hashmap	randpre	644	REJECTED getOldValue=409;REJECTED remove=235	0
+hashmap	randpre-pool	86	REJECTED getOldValue=35;REJECTED remove=51	0
+hashmap	randpre-timed	0		0
+hashmap	randpre-pool-timed	0		0
+bst	randpre	0		0
+bst	randpre-pool	0		0
+bst	randpre-timed	0		0
+bst	randpre-pool-timed	0		0
+graph	randpre	0		0
+graph	randpre-pool	0		0
+graph	randpre-timed	0		0
+graph	randpre-pool-timed	0		0
+lrucache	randpre	0		0
+lrucache	randpre-pool	0		0
+lrucache	randpre-timed	0		0
+lrucache	randpre-pool-timed	0		0
+taskqueue	randpre	0		0
+taskqueue	randpre-pool	0		0
+taskqueue	randpre-timed	0		0
+taskqueue	randpre-pool-timed	0		0
+ticketservice	randpre	991	REJECTED reserveSeats=718;REJECTED findAndHoldSeats=273	0
+ticketservice	randpre-pool	514	REJECTED findAndHoldSeats=514	0
+ticketservice	randpre-timed	10	REJECTED findAndHoldSeats=10	0
+ticketservice	randpre-pool-timed	10	REJECTED findAndHoldSeats=10	0
+orderservice	randpre	402	REJECTED placeOrder=292;REJECTED stockLevel=86;REJECTED ship=24	2
+orderservice	randpre-pool	0		47
+orderservice	randpre-timed	0		0
+orderservice	randpre-pool-timed	0		0

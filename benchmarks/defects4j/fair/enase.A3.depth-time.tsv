@@ -1,0 +1,25 @@
+library	set	testgen_depth_median	testgen_valid_calls	testgen_ms_median	randpre_depth_median	randpre_valid_calls	randpre_ms_median	randpre-pool_depth_median	randpre-pool_valid_calls	randpre-pool_ms_median	randpre-timed_depth_median	randpre-timed_valid_calls	randpre-timed_ms_median	randpre-pool-timed_depth_median	randpre-pool-timed_valid_calls	randpre-pool-timed_ms_median
+stack	short	4	4	6896	4	4	38.5	4	4	29.5	4	4	28	4	4	25.5
+stack	long	24	24	16050	24	24	32.5	24	24	33	24	24	27.5	24	24	29
+stack	family	5	396	879.5	5	396	0	5	396	0						
+queue	short	5	5	6488	5	5	36.5	5	5	30						
+queue	long	24	24	18689	24	24	33	24	24	26.5						
+mathlib	short	4	4	17696	4	4	38.5	4	4	29.5	4	4	30	4	4	27.5
+mathlib	long	24	24	64636	24	24	64.5	24	24	62.5	24	24	62	24	24	44.5
+arraylib	short	5	5	17597	5	5	44	5	5	40.5	5	5	51	5	5	34.5
+arraylib	long	24	24	52866	0	0	72.5	24	24	48	24	24	59.5	24	24	43
+linkedlist	short	4	4	8604	4	4	28	4	4	37.5						
+linkedlist	long	24	24	28134	24	24	34	24	24	37						
+heap	short	5	5	8051	5	5	26.5	5	5	22						
+heap	long	24	24	20722	24	24	30.5	24	24	30						
+set	short	4	4	10261	4	4	50	4	4	30.5	4	4	42.5	4	4	26.5
+set	long	24	24	40732	0	0	74	24	24	38.5	24	24	58	24	24	32.5
+hashmap	short	4	4	12783	2	2	58	4	4	29	4	4	48	4	4	26.5
+hashmap	long	24	24	50036	0	0	85	24	24	43	24	24	72.5	24	24	34
+hashmap	family	5	498	2838.5	5	161	1.5	5	447	2						
+ticketservice	short	4	4	10008	0	0	56.5	4	4	29.5	4	4	2131	4	4	28
+ticketservice	long	23	23	45625	0	0	71	0	0	63	0	0	45634	0	0	45634
+ticketservice	family	5	600	4694.5	4	79	3	5	312	2						
+orderservice	short	4	4	15166	0	0	109.5	4	4	112	4	4	142	4	4	88.5
+orderservice	long	24	24	56898	0	0	87.5	24	24	124.5	24	24	267.5	24	24	115.5
+orderservice	family	5	205	2921	4	22	2	5	230	2						

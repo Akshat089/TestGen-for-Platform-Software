@@ -1,0 +1,17 @@
+tool	suite_kills	post	exception	pre_divergence	timeout	other
+testgen-long	486	275	182	29	0	0
+testgen-all	504	284	191	29	0	0
+randoop	1810	1039	671	100	0	0
+evosuite-default	2466	1498	863	105	0	0
+evosuite-blackbox	2676	1535	1034	107	0	0
+randoop-b180	1810	1039	671	100	0	0
+evosuite-default-b180	2556	1512	940	104	0	0
+evosuite-blackbox-b180	2577	1476	996	105	0	0
+randpre-long	1300	592	649	57	2	0
+randpre-all	2411	1168	1142	99	2	0
+randpre-pool-long	4346	2648	1408	286	4	0
+randpre-pool-all	4804	2799	1680	321	4	0
+randpre-timed-long	3018	1804	1109	97	8	0
+randpre-timed-all	4027	2319	1519	181	8	0
+randpre-pool-timed-long	4552	2801	1457	290	4	0
+randpre-pool-timed-all	5129	2942	1859	324	4	0
