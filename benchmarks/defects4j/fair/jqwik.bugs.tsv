@@ -1,0 +1,121 @@
+bug	tool	suite	tests	kept	result	test	call	message
+Collections-1	jqwik	jqwik-s1	1000	984	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain71	7	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s2	1000	987	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain304	4	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s3	1000	983	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain429	6	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s4	1000	983	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain482	8	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s5	1000	984	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain46	7	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s6	1000	983	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain109	5	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s7	1000	992	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain53	5	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s8	1000	990	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain503	5	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s9	1000	978	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain121	9	POST setValue: M.get(other) == otherValue
+Collections-1	jqwik	jqwik-s10	1000	985	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain275	6	POST setValue: M.get(other) == otherValue
+Collections-15	jqwik	jqwik-s1	995	812	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	6	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s2	995	840	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	8	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s3	999	836	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain11	3	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s4	998	853	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain18	10	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s5	998	829	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	9	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s6	998	847	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain21	7	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s7	998	837	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	9	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s8	999	841	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain5	5	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s9	997	863	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	10	POST set: L.contains(e)
+Collections-15	jqwik	jqwik-s10	997	834	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	7	POST set: L.contains(e)
+Collections-16	jqwik	jqwik-s1	995	914	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain14	5	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s2	995	940	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	12	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s3	999	925	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	5	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s4	998	932	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain10	4	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s5	998	927	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	6	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s6	998	928	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain14	7	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s7	998	934	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain6	6	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s8	999	943	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain10	7	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s9	997	936	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain4	10	POST subList: subTrackedSize == subSize
+Collections-16	jqwik	jqwik-s10	997	932	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain33	4	POST subList: subTrackedSize == subSize
+Collections-19	jqwik	jqwik-s1	995	995	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	5	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s2	995	995	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain16	6	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s3	999	999	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain15	9	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s4	998	998	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain11	3	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s5	998	998	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain21	7	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s6	998	998	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	7	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s7	998	998	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	6	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s8	999	999	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain16	7	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s9	997	997	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain25	7	POST setExisting: L.contains(e)
+Collections-19	jqwik	jqwik-s10	997	997	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain16	8	POST setExisting: L.contains(e)
+Collections-20	jqwik	jqwik-s1	957	957	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain657	14	POST iterPrevious: elem == L.get(itNextIndex)
+Collections-20	jqwik	jqwik-s2	944	944	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s3	949	949	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s4	951	951	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s5	967	967	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s6	952	952	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s7	966	966	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s8	954	954	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s9	949	949	NOT_DETECTED			
+Collections-20	jqwik	jqwik-s10	947	947	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s1	993	993	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain541	8	POST subRemoveAt: changed == false
+Collections-21	jqwik	jqwik-s2	997	997	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s3	991	991	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s4	991	991	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s5	993	993	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s6	997	997	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain435	6	POST subRemoveAt: changed == false
+Collections-21	jqwik	jqwik-s7	989	989	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain434	7	POST subRemoveAt: changed == false
+Collections-21	jqwik	jqwik-s8	992	992	NOT_DETECTED			
+Collections-21	jqwik	jqwik-s9	995	995	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain116	6	POST subRemoveAt: changed == false
+Collections-21	jqwik	jqwik-s10	998	998	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain111	5	POST subRemoveAt: changed == false
+Collections-22	jqwik	jqwik-s1	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain33	10	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 4, Size: 3
+Collections-22	jqwik	jqwik-s2	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain101	4	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 2, Size: 1
+Collections-22	jqwik	jqwik-s3	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain45	8	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 3, Size: 2
+Collections-22	jqwik	jqwik-s4	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain152	13	POST putAllExistingAt: M.indexOf(k2) == M.indexOf(k1) + 1
+Collections-22	jqwik	jqwik-s5	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain602	9	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 2, Size: 1
+Collections-22	jqwik	jqwik-s6	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain462	9	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 3, Size: 2
+Collections-22	jqwik	jqwik-s7	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain19	8	THROW putAllExistingAt: java.lang.IndexOutOfBoundsException: Index: 4, Size: 3
+Collections-22	jqwik	jqwik-s8	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain72	8	POST putAllExistingAt: M.indexOf(k2) == M.indexOf(k1) + 1
+Collections-22	jqwik	jqwik-s9	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain34	8	POST putAllExistingAt: M.indexOf(k2) == M.indexOf(k1) + 1
+Collections-22	jqwik	jqwik-s10	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain59	13	POST putAllExistingAt: M.indexOf(k2) == M.indexOf(k1) + 1
+Collections-4	jqwik	jqwik-s1	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	2	POST put: r == value
+Collections-4	jqwik	jqwik-s2	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	4	POST put: r == value
+Collections-4	jqwik	jqwik-s3	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	1	POST putAllPair: changed == true
+Collections-4	jqwik	jqwik-s4	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	2	POST putAllPair: changed == true
+Collections-4	jqwik	jqwik-s5	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	1	POST putAllPair: changed == true
+Collections-4	jqwik	jqwik-s6	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	3	POST put: r == value
+Collections-4	jqwik	jqwik-s7	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	1	POST put: r == value
+Collections-4	jqwik	jqwik-s8	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	3	POST putAllPair: changed == true
+Collections-4	jqwik	jqwik-s9	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	1	POST put: r == value
+Collections-4	jqwik	jqwik-s10	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	1	POST put: r == value
+Collections-5	jqwik	jqwik-s1	995	770	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain11	10	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s2	995	755	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain11	4	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s3	999	777	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain10	10	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s4	998	794	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain20	6	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s5	998	756	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	11	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s6	998	772	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain8	5	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s7	998	776	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain55	6	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s8	999	762	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain14	5	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s9	997	799	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain20	5	POST addAllAt: L.get(index) == a
+Collections-5	jqwik	jqwik-s10	997	767	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain6	6	POST addAllAt: L.get(index) == a
+Collections-6	jqwik	jqwik-s1	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain76	11	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s2	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain64	10	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s3	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain89	13	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s4	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain61	7	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s5	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain12	11	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s6	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain2	12	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s7	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain29	5	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s8	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain44	7	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s9	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain15	7	POST remove: removedVal == stored
+Collections-6	jqwik	jqwik-s10	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain26	4	POST remove: removedVal == stored
+Lang-59	jqwik	jqwik-s1	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain21	12	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 31, count 5, length 35
+Lang-59	jqwik	jqwik-s2	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain44	9	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 5, length 4
+Lang-59	jqwik	jqwik-s3	999	999	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain40	7	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 4, length 1
+Lang-59	jqwik	jqwik-s4	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain70	3	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 21, count 5, length 25
+Lang-59	jqwik	jqwik-s5	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain22	4	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 3, length 1
+Lang-59	jqwik	jqwik-s6	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain7	5	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 208, count 4, length 210
+Lang-59	jqwik	jqwik-s7	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain11	6	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 5, length 3
+Lang-59	jqwik	jqwik-s8	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain19	10	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 4, length 3
+Lang-59	jqwik	jqwik-s9	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain65	9	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 0, count 5, length 2
+Lang-59	jqwik	jqwik-s10	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain154	12	THROW appendPadRight: java.lang.StringIndexOutOfBoundsException: offset 3, count 5, length 7
+Lang-61	jqwik	jqwik-s1	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain27	10	THROW deleteFirst: java.lang.ArrayIndexOutOfBoundsException: arraycopy: length -292 is negative
+Lang-61	jqwik	jqwik-s2	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain6	14	POST indexOf: pos == content.indexOf(s)
+Lang-61	jqwik	jqwik-s3	999	999	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain3	16	THROW deleteFirst: java.lang.ArrayIndexOutOfBoundsException: arraycopy: length -21 is negative
+Lang-61	jqwik	jqwik-s4	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain7	8	THROW deleteAll: java.lang.ArrayIndexOutOfBoundsException: arraycopy: length -5 is negative
+Lang-61	jqwik	jqwik-s5	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain24	8	THROW deleteAll: java.lang.ArrayIndexOutOfBoundsException: arraycopy: length -4 is negative
+Lang-61	jqwik	jqwik-s6	999	999	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain40	9	POST deleteAll: content.indexOf(s) == -1
+Lang-61	jqwik	jqwik-s7	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain1	9	POST deleteAll: content.indexOf(s) == -1
+Lang-61	jqwik	jqwik-s8	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain19	8	POST deleteAll: content.indexOf(s) == -1
+Lang-61	jqwik	jqwik-s9	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain17	5	THROW deleteFirst: java.lang.ArrayIndexOutOfBoundsException: arraycopy: length -3 is negative
+Lang-61	jqwik	jqwik-s10	1000	1000	DETECTED	in.ac.iiitb.plproject.atc.generated.JqwikTest#chain16	8	POST indexOf: pos == content.indexOf(s)
